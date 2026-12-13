@@ -8,8 +8,7 @@ An interactive Streamlit teaching application covering the classic Prisoner's Di
   <img src="images/image_1.jpg"width="32%"/>
   <img src="images/image_2.jpg"width="32%"/>
   <img src="images/image_3.jpg"width="32%"/>
-       alt="Prisoner's Dilemma"
-       width="900">
+  <alt="Prisoner's Dilemma" width="900">
 </p>
 
 
@@ -43,7 +42,7 @@ The repeated game includes optional action noise: each player's intended action 
 
 <p align="center">
   <img src="images/image_4.jpg"width="70%"/>
-       width="900">
+  <width="900">
 </p>
 
 
@@ -51,8 +50,7 @@ The repeated game includes optional action noise: each player's intended action 
   <img src="images/image_5.jpg"width="32%"/>
   <img src="images/image_6.jpg"width="32%"/>
   <img src="images/image_7.jpg"width="32%"/>
-       alt="Prisoner's Dilemma"
-       width="900">
+  <alt="Prisoner's Dilemma" width="900">
 </p>
 
 ## Run locally
